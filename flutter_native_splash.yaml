@@ -1,0 +1,14 @@
+flutter_native_splash:
+  color: '#ffffff'
+  image: assets/logo_name.png
+  branding: assets/splash_image.png
+  branding_mode: bottom
+  color_dark: '#ffffff'
+  android_12:
+    image: assets/logo.png
+    color: '#ffffff'
+    branding: assets/splash_image.png
+    branding_mode: bottom
+    color_dark: '#ffffff'
+  android_gravity: center_horizontal
+  ios_content_mode: scaleAspectFit
